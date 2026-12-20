@@ -1,0 +1,66 @@
+[
+  {
+    "id": "mug-stoneware-breakfast",
+    "name": "Stoneware Breakfast Mug",
+    "price": 550,
+    "category": "mugs",
+    "bestseller": true,
+    "image": ""
+  },
+  {
+    "id": "mug-speckled-clay",
+    "name": "Speckled Clay Mug",
+    "price": 495,
+    "category": "mugs",
+    "bestseller": false,
+    "image": ""
+  },
+  {
+    "id": "mug-matte-camp",
+    "name": "Matte Glaze Camp Mug",
+    "price": 525,
+    "category": "mugs",
+    "bestseller": false,
+    "image": ""
+  },
+  {
+    "id": "bowl-rustic-glaze-set3",
+    "name": "Rustic Glaze Serving Bowl (Set of 3)",
+    "price": 1299,
+    "category": "bowls",
+    "bestseller": true,
+    "image": ""
+  },
+  {
+    "id": "bowl-deep-stoneware",
+    "name": "Deep Stoneware Bowl",
+    "price": 650,
+    "category": "bowls",
+    "bestseller": false,
+    "image": ""
+  },
+  {
+    "id": "plate-handthrown-set2",
+    "name": "Hand-thrown Dinner Plate (Set of 2)",
+    "price": 990,
+    "category": "plates",
+    "bestseller": true,
+    "image": ""
+  },
+  {
+    "id": "plate-side-natural",
+    "name": "Side Plate, Natural Glaze",
+    "price": 420,
+    "category": "plates",
+    "bestseller": false,
+    "image": ""
+  },
+  {
+    "id": "vase-speckled-clay",
+    "name": "Speckled Clay Vase",
+    "price": 1150,
+    "category": "vases",
+    "bestseller": true,
+    "image": ""
+  }
+]
