@@ -5,7 +5,13 @@
     "price": 550,
     "category": "mugs",
     "bestseller": true,
-    "image": "1.jpeg"
+    "image": "1.jpeg",
+    "images": [
+      "1.jpeg",
+      "2.jpeg",
+      "3.jpeg",
+      "4.jpeg"
+    ]
   },
   {
     "id": "mug-speckled-clay",
@@ -13,7 +19,7 @@
     "price": 495,
     "category": "mugs",
     "bestseller": false,
-    "image": ""
+    "image": "1.jpeg"
   },
   {
     "id": "mug-matte-camp",
@@ -21,7 +27,7 @@
     "price": 525,
     "category": "mugs",
     "bestseller": false,
-    "image": ""
+    "image": "1.jpeg"
   },
   {
     "id": "bowl-rustic-glaze-set3",
@@ -29,7 +35,7 @@
     "price": 1299,
     "category": "bowls",
     "bestseller": true,
-    "image": ""
+    "image": "1.jpeg"
   },
   {
     "id": "bowl-deep-stoneware",
@@ -37,7 +43,7 @@
     "price": 650,
     "category": "bowls",
     "bestseller": false,
-    "image": ""
+    "image": "1.jpeg"
   },
   {
     "id": "plate-handthrown-set2",
@@ -45,7 +51,7 @@
     "price": 990,
     "category": "plates",
     "bestseller": true,
-    "image": ""
+    "image": "1.jpeg"
   },
   {
     "id": "plate-side-natural",
@@ -53,7 +59,7 @@
     "price": 420,
     "category": "plates",
     "bestseller": false,
-    "image": ""
+    "image": "1.jpeg"
   },
   {
     "id": "vase-speckled-clay",
@@ -61,6 +67,6 @@
     "price": 1150,
     "category": "vases",
     "bestseller": true,
-    "image": ""
+    "image": "1.jpeg"
   }
 ]
